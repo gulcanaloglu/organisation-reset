@@ -679,10 +679,13 @@ nav{background:rgba(250,246,245,.92)}
 .card-dark .card-tag{color:var(--hl-light) !important}
 .testi-who{margin-top:1rem;font-size:.85rem;color:var(--muted-light);letter-spacing:.02em}
 .testi-who strong{color:var(--text);font-weight:600}
-.guide-split{max-width:440px;margin:2.5rem auto 0}
+.guide-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:3rem;max-width:880px;margin:2.5rem auto 0;align-items:center}
 .guide-cover img{width:100%;display:block;aspect-ratio:1/1;object-fit:cover}
-#more .guide-split .card{background:none;border:0;padding:1.75rem 0 0;text-align:center !important}
-#more .guide-split .card p{margin-bottom:1.5rem}
+#more .guide-split .card{background:none;border:0;padding:0;text-align:left !important}
+#more .guide-split .card-t{font-size:1.6rem}
+#more .guide-split .card p{margin-bottom:1.75rem;font-size:17px}
+#more .guide-split .btn-plan{margin-top:0;align-self:flex-start;padding:.95rem 2rem}
+@media(max-width:720px){.guide-split{grid-template-columns:minmax(0,1fr);gap:1.75rem;max-width:440px}#more .guide-split .btn-plan{align-self:stretch}}
 .foot-r{display:flex;align-items:center;flex-wrap:wrap;gap:.75rem}
 .ig{display:inline-flex;align-items:center;gap:.4rem;color:var(--hl);text-decoration:none;font-weight:500;padding:.5rem .25rem;margin-left:.5rem}
 .ig svg{width:22px;height:22px}
