@@ -710,6 +710,17 @@ nav{background:rgba(250,246,245,.92)}
 .card-dark .card-terms{border-top-color:rgba(250,250,248,.16)}
 .card-dark .card-terms span{color:rgba(250,250,248,.55)}
 .card-dark .card-terms b{color:var(--bg)}
+.desk-strip{margin:2.5rem auto 0;max-width:1000px;display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;text-align:left;background:var(--bg);border:1px solid var(--border);padding:2rem 2rem 2.25rem}
+.desk-pre{font-family:'Syne',sans-serif;font-weight:700;font-size:1rem;color:var(--text);margin-bottom:1rem;padding-bottom:.9rem;border-bottom:1px solid var(--border)}
+.desk-strip .card-t{margin-bottom:.5rem}
+.desk-strip p{color:var(--muted);margin:0;font-size:17px;line-height:1.7}
+.desk-strip .card-terms{margin:1.25rem 0 0}
+.desk-r{display:flex;flex-direction:column}
+.desk-r .incl-list{margin-bottom:1.25rem}
+.btn-outline{background:transparent!important;color:var(--text)!important;border:1px solid var(--text)}
+@media (max-width:760px){.desk-strip{grid-template-columns:minmax(0,1fr);gap:1.25rem;padding:1.75rem 1.5rem}}
+#start .card .card-terms{margin-top:auto}
+#start .card .card-terms+.btn-plan{margin-top:0}
 .freq{border:1px solid var(--border);margin:0 0 1.5rem}
 .freq-head{padding:.6rem .9rem;border-bottom:1px solid var(--border);font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--hl)}
 .freq-opts{display:grid;grid-auto-flow:column;grid-auto-columns:1fr}
@@ -809,7 +820,7 @@ nav{background:rgba(250,246,245,.92)}
         <p>For those who want dedicated, hands-on guidance throughout their strength journey.</p>
         <p>Together, we'll build your strength, improve your mobility and develop the confidence to lift independently.</p>
         <div class="incl-list">
-          <div class="offer-row"><span class="offer-check">✓</span><span>In-depth movement and strength assessment</span></div>
+          <div class="offer-row"><span class="offer-check">✓</span><span>In-depth movement assessment</span></div>
           <div class="offer-row"><span class="offer-check">✓</span><span>Individualized progressive training program</span></div>
           <div class="offer-row"><span class="offer-check">✓</span><span>Dedicated one-to-one coaching at the gym</span></div>
           <div class="offer-row"><span class="offer-check">✓</span><span>Personal mobility and recovery routine</span></div>
@@ -829,7 +840,7 @@ nav{background:rgba(250,246,245,.92)}
         <div class="card-t">Hybrid Coaching</div>
         <p>For those who enjoy training independently but want professional direction, structure and accountability.</p>
         <div class="incl-list">
-          <div class="offer-row"><span class="offer-check">✓</span><span>In-depth initial assessment</span></div>
+          <div class="offer-row"><span class="offer-check">✓</span><span>In-depth movement assessment</span></div>
           <div class="offer-row"><span class="offer-check">✓</span><span>Personalized progressive strength program</span></div>
           <div class="offer-row"><span class="offer-check">✓</span><span>Regular in-person coaching</span></div>
           <div class="offer-row"><span class="offer-check">✓</span><span>Weekly progress check-ins</span></div>
@@ -846,6 +857,28 @@ nav{background:rgba(250,246,245,.92)}
       </div>
     </div>
     <p class="guarantee r"><strong>No risk to start.</strong> If after your first week it doesn't feel right, you can stop and I'll refund the rest of your program.</p>
+    <div class="desk-strip r">
+      <div class="desk-l">
+        <div class="desk-pre">Not ready for 12 weeks?</div>
+        <div class="card-eyebrow">Independent practice · At home</div>
+        <div class="card-t">Beyond the Desk</div>
+        <p>For those who spend long hours sitting and want to feel less stiff, move more freely and feel better in their body.</p>
+        <div class="card-terms">
+          <div><span>Commitment</span><b>4 weeks</b></div>
+          <div><span>Practice frequency</span><b>15 minutes a day</b></div>
+        </div>
+      </div>
+      <div class="desk-r">
+        <div class="incl-list">
+          <div class="offer-row"><span class="offer-check">✓</span><span>In-depth movement assessment</span></div>
+          <div class="offer-row"><span class="offer-check">✓</span><span>Personalized daily movement routine</span></div>
+          <div class="offer-row"><span class="offer-check">✓</span><span>Targeted breathing, mobility and core control exercises</span></div>
+          <div class="offer-row"><span class="offer-check">✓</span><span>Exercise demonstration videos</span></div>
+          <div class="offer-row"><span class="offer-check">✓</span><span>Technique and movement cues</span></div>
+        </div>
+        <a href="https://docs.google.com/forms/d/1oCGQKKPeOPr_A-rERquKrGzYrXC_iywbBPhRpmHz8hE/viewform" target="_blank" rel="noopener" class="btn-plan btn-outline">Book a discovery call</a>
+      </div>
+    </div>
   </div>
 </section>
 
