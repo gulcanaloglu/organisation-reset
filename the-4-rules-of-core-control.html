@@ -583,6 +583,13 @@ a:focus-visible,button:focus-visible,.faq-q:focus-visible,input:focus-visible,se
 #form-success p{margin:0;font-size:16px;line-height:1.7;color:var(--text)}
 @media(prefers-reduced-motion:reduce){.signup-spinner{animation:none}}
 </style>
+<script>
+(function(){try{var q=location.search;
+if(/[?&]notrack\b/.test(q)){localStorage.setItem('umami.disabled','1');}
+if(/[?&]track\b/.test(q)){localStorage.removeItem('umami.disabled')}
+if(/[?&](no)?track\b/.test(q)&&history.replaceState){history.replaceState(null,'',location.pathname+location.hash)}
+}catch(e){}})();
+</script>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="383e932a-6f9b-4995-b71a-86f3024cc2e1" data-domains="gulcan-alo.com"></script>
 </head>
 <body>

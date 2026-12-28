@@ -770,6 +770,13 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--hl);outline-offset:
 #final-cta h2 em{color:var(--hl-light)}
 .ps-dots button[aria-current="true"]{background:var(--accent)}
 </style>
+<script>
+(function(){try{var q=location.search;
+if(/[?&]notrack\b/.test(q)){localStorage.setItem('umami.disabled','1');}
+if(/[?&]track\b/.test(q)){localStorage.removeItem('umami.disabled')}
+if(/[?&](no)?track\b/.test(q)&&history.replaceState){history.replaceState(null,'',location.pathname+location.hash)}
+}catch(e){}})();
+</script>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="383e932a-6f9b-4995-b71a-86f3024cc2e1" data-domains="gulcan-alo.com"></script>
 </head>
 <body>
