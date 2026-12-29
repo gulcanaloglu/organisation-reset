@@ -1058,5 +1058,18 @@ document.querySelectorAll('.proof-slider').forEach(sl => {
 }
 </script>
 
+<script>
+(function(){try{
+var k='ga_src',src=sessionStorage.getItem(k);
+if(!src){var u=new URLSearchParams(location.search),r=document.referrer||'',h='';
+ try{h=r?new URL(r).hostname.replace(/^www\./,''):''}catch(e){}
+ if(u.get('utm_source')){src=u.get('utm_source')+(u.get('utm_medium')?' / '+u.get('utm_medium'):'')}
+ else if(h&&h!=='gulcan-alo.com'){src=h}
+ else if(/Instagram/i.test(navigator.userAgent)){src='instagram (no link info)'}
+ else{src='direct (typed, bookmark or QR code)'}
+ sessionStorage.setItem(k,src)}
+document.querySelectorAll('[data-umami-event]').forEach(function(b){b.setAttribute('data-umami-event-source',src)});
+}catch(e){}})();
+</script>
 </body>
 </html>
