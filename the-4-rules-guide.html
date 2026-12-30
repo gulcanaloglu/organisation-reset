@@ -421,5 +421,23 @@ document.querySelectorAll('.proof-slider').forEach(function(sl){
 });
 </script>
 <script>document.querySelectorAll('[data-umami-event]').forEach(function(b){b.setAttribute('data-umami-event-source','4 rules guide')});</script>
+<script>
+(function(){try{
+var src='';try{var u=new URLSearchParams(location.search),r=document.referrer,h='';try{h=r?new URL(r).hostname.replace(/^www\./,''):''}catch(e){}
+src=u.get('utm_source')?u.get('utm_source')+(u.get('utm_medium')?' / '+u.get('utm_medium'):''):(h&&h!=='gulcan-alo.com'?h:(/Instagram/i.test(navigator.userAgent)?'instagram (no link info)':'direct'))}catch(e){}
+var sent={},q=[];
+function send(n){if(sent[n])return;sent[n]=1;if(window.umami&&umami.track)umami.track(n,{source:src});else q.push(n)}
+var fl=setInterval(function(){if(window.umami&&umami.track){clearInterval(fl);q.splice(0).forEach(function(n){sent[n]=0;send(n)})}},1000);setTimeout(function(){clearInterval(fl)},60000);
+/* reading time: counts only while the page is visible */
+var secs=0,marks=[[30,'Guide read: 30 sec'],[60,'Guide read: 1 min'],[180,'Guide read: 3 min'],[300,'Guide read: 5 min']];
+var tm=setInterval(function(){if(document.visibilityState==='visible'){secs++;marks.forEach(function(m){if(secs>=m[0])send(m[1])});if(secs>=300)clearInterval(tm)}},1000);
+/* how far they read */
+var spots=[['rule-01','Guide reached: Rule 1'],['rule-02','Guide reached: Rule 2'],['rule-03','Guide reached: Rule 3'],['rule-04','Guide reached: Rule 4']];
+var endEl=document.querySelector('.coaching-split')||document.querySelector('footer');
+if(endEl){endEl.id=endEl.id||'guide-end';spots.push([endEl.id,'Guide reached: End'])}
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var i=spots.findIndex(function(s){return s[0]===e.target.id});for(var k=0;k<=i;k++)send(spots[k][1]);io.unobserve(e.target)}})},{rootMargin:'0px 0px -35% 0px'});
+spots.forEach(function(s){var el=document.getElementById(s[0]);if(el)io.observe(el)})}
+}catch(e){}})();
+</script>
 </body>
 </html>
