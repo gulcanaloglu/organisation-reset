@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book a discovery call · Gülcan Aloğlu</title>
+<meta name="description" content="Answer a few quick questions and pick a time for a free discovery call.">
+<link rel="canonical" href="https://gulcan-alo.com/book">
+<style>
+@font-face {
+  font-family: 'Syne';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url(/fonts/syne-latin-ext-600-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Syne';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url(/fonts/syne-latin-600-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Syne';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url(/fonts/syne-latin-ext-700-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Syne';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url(/fonts/syne-latin-700-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Syne';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 800;
+  src: url(/fonts/syne-latin-ext-800-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Syne';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 800;
+  src: url(/fonts/syne-latin-800-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Instrument Serif';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(/fonts/instrument-serif-latin-ext-400-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Instrument Serif';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(/fonts/instrument-serif-latin-400-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Instrument Serif';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 400;
+  src: url(/fonts/instrument-serif-latin-ext-400-italic.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Instrument Serif';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 400;
+  src: url(/fonts/instrument-serif-latin-400-italic.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(/fonts/geist-latin-ext-400-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(/fonts/geist-latin-400-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url(/fonts/geist-latin-ext-500-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url(/fonts/geist-latin-500-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url(/fonts/geist-latin-ext-600-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url(/fonts/geist-latin-600-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+</style>
+<script>
+(function(){try{var q=location.search;
+if(/[?&]notrack\b/.test(q)){localStorage.setItem('umami.disabled','1');}
+if(/[?&]track\b/.test(q)){localStorage.removeItem('umami.disabled')}
+if(/[?&](no)?track\b/.test(q)&&history.replaceState){history.replaceState(null,'',location.pathname+location.hash)}
+}catch(e){}})();
+</script>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="383e932a-6f9b-4995-b71a-86f3024cc2e1" data-domains="gulcan-alo.com"></script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#FAF6F5;--bg2:#F1E8E7;--bg3:#E6D9DB;--text:#2B1A1D;--muted:#5B4A4E;--muted-light:#75656A;--border:#E5D9DA;--accent:#4A1A20;--hl:#7A2E3A;--hl-light:#DDBFC5;--mauve:#8E5A66;
+--serif:'Instrument Serif',Georgia,serif;--bold:'Syne',system-ui,sans-serif;--sans:'Geist',system-ui,sans-serif}
+html,body{height:100%}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;display:flex;flex-direction:column;min-height:100vh}
+a{color:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--hl);outline-offset:2px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:1.1rem 1.5rem;border-bottom:1px solid var(--border)}
+.nav-name{font-family:var(--bold);font-weight:700;font-size:.95rem;text-decoration:none}
+.nav-back{font-size:.8rem;color:var(--muted);text-decoration:none}
+.progress{height:3px;background:var(--bg3)}
+.progress span{display:block;height:100%;width:0;background:var(--hl);transition:width .35s ease}
+main{flex:1;display:flex;justify-content:center;padding:2.5rem 1.25rem 3rem}
+.box{width:100%;max-width:560px}
+.step{display:none;animation:in .35s ease}
+.step.on{display:block}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.count{font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--hl);margin-bottom:.9rem}
+h1,h2{font-family:var(--bold);font-weight:700;line-height:1.15;letter-spacing:-.01em}
+h1{font-size:clamp(1.9rem,6vw,2.5rem);margin-bottom:1rem}
+h1 em,h2 em{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--hl)}
+h2{font-size:clamp(1.45rem,5vw,1.85rem);margin-bottom:.5rem}
+.hint{color:var(--muted);font-size:.95rem;margin-bottom:1.6rem}
+.lead{color:var(--muted);font-size:1.05rem;margin-bottom:2rem}
+.meta{display:flex;gap:1.25rem;flex-wrap:wrap;font-size:.85rem;color:var(--muted-light);margin-bottom:2rem}
+.opts{display:flex;flex-direction:column;gap:.6rem;margin-bottom:1.5rem}
+.opt{display:flex;align-items:center;gap:.85rem;width:100%;text-align:left;padding:1rem 1.1rem;background:#fff;border:1px solid var(--border);border-radius:10px;font:inherit;font-size:1rem;color:var(--text);cursor:pointer;transition:border-color .15s,background .15s}
+.opt:hover{border-color:var(--mauve)}
+.opt .mk{flex-shrink:0;width:20px;height:20px;border:1.5px solid var(--faint,#CDBFC2);border-radius:50%;display:grid;place-items:center;transition:all .15s}
+.opt.multi .mk{border-radius:5px}
+.opt[aria-pressed="true"]{border-color:var(--hl);background:#F7EEEF}
+.opt[aria-pressed="true"] .mk{background:var(--hl);border-color:var(--hl)}
+.opt[aria-pressed="true"] .mk::after{content:'';width:6px;height:10px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.other-in{display:none;margin-top:-.2rem}
+.other-in.on{display:block}
+label.f{display:block;font-size:.85rem;font-weight:500;color:var(--muted);margin:0 0 .4rem}
+input[type=text],input[type=email],textarea{width:100%;padding:.95rem 1rem;border:1px solid var(--border);border-radius:10px;background:#fff;font:inherit;font-size:1rem;color:var(--text)}
+input:focus,textarea:focus{border-color:var(--hl);outline:none}
+textarea{min-height:120px;resize:vertical}
+.field{margin-bottom:1.1rem}
+.row{display:flex;gap:.75rem;align-items:center;margin-top:.5rem}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:.5rem;padding:1rem 1.6rem;background:var(--accent);color:#fff;border:none;border-radius:999px;font:inherit;font-size:.95rem;font-weight:500;cursor:pointer;transition:opacity .2s;text-decoration:none}
+.btn:hover{opacity:.88}
+.btn[disabled]{opacity:.35;cursor:not-allowed}
+.btn-wide{width:100%}
+.back{background:none;border:none;font:inherit;font-size:.9rem;color:var(--muted);cursor:pointer;padding:.75rem .5rem;text-decoration:underline;text-underline-offset:3px}
+.skip{margin-left:auto}
+.err{color:#9B1C2C;font-size:.85rem;margin-top:.35rem;display:none}
+.err.on{display:block}
+.note{font-size:.8rem;color:var(--muted-light);margin-top:1rem}
+.cal{margin:0 -1.25rem;min-height:720px}
+.cal iframe{width:100%;height:1050px;border:0;display:block}
+.cal-fallback{text-align:center;padding:1rem 0;font-size:.9rem;color:var(--muted)}
+.done-icon{width:52px;height:52px;border-radius:50%;background:var(--hl);display:grid;place-items:center;margin-bottom:1.5rem}
+.done-icon::after{content:'';width:12px;height:22px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg) translate(-2px,-2px)}
+.guide-card{margin-top:2rem;padding:1.4rem;background:var(--bg2);border:1px solid var(--border);border-radius:12px}
+.guide-card p{font-size:.95rem;color:var(--muted);margin:.3rem 0 1rem}
+footer{text-align:center;font-size:.78rem;color:var(--muted-light);padding:1.5rem}
+@media(min-width:700px){main{padding-top:4rem}.cal{margin:0}}
+</style>
+</head>
+<body>
+<nav><a class="nav-name" href="/">Gülcan.Alo</a><a class="nav-back" href="/">← Back to site</a></nav>
+<div class="progress" aria-hidden="true"><span id="bar"></span></div>
+
+<main><div class="box">
+
+<section class="step on" data-step="0" data-name="Intro">
+  <h1>Let's see if we're<br><em>a good fit.</em></h1>
+  <p class="lead">A few quick questions so I can prepare. Then you pick a time for a free discovery call.</p>
+  <div class="meta"><span>About 1 minute</span><span>Free 20-minute call</span><span>No commitment</span></div>
+  <button class="btn btn-wide" data-next>Let's start →</button>
+</section>
+
+<section class="step" data-step="1" data-name="Goals">
+  <p class="count">Question 1 of 5</p>
+  <h2>What would you like from your training?</h2>
+  <p class="hint">Tick all that apply.</p>
+  <div class="opts" data-key="goals" data-multi>
+    <button type="button" class="opt multi" aria-pressed="false"><span class="mk"></span>Feel my strength smooth and controlled, not forced</button>
+    <button type="button" class="opt multi" aria-pressed="false"><span class="mk"></span>Lift with confidence and know I'm doing it right</button>
+    <button type="button" class="opt multi" aria-pressed="false"><span class="mk"></span>Stop my neck, back or hips from taking over</button>
+    <button type="button" class="opt multi" aria-pressed="false"><span class="mk"></span>Train well for the years ahead</button>
+    <button type="button" class="opt multi" aria-pressed="false"><span class="mk"></span>Reach a skill (pull-up, hang, handstand…)</button>
+    <button type="button" class="opt multi" aria-pressed="false"><span class="mk"></span>Look and feel good in my body</button>
+    <button type="button" class="opt multi" aria-pressed="false" data-other><span class="mk"></span>Something else</button>
+    <div class="other-in"><input type="text" id="goals-other" placeholder="Tell me in a few words" aria-label="Other goal"></div>
+  </div>
+  <div class="row"><button class="back" data-back>Back</button><button class="btn skip" data-next disabled>Continue →</button></div>
+</section>
+
+<section class="step" data-step="2" data-name="Format">
+  <p class="count">Question 2 of 5</p>
+  <h2>How would you like to work?</h2>
+  <p class="hint">&nbsp;</p>
+  <div class="opts" data-key="format">
+    <button type="button" class="opt" aria-pressed="false"><span class="mk"></span>In person in Berlin</button>
+    <button type="button" class="opt" aria-pressed="false"><span class="mk"></span>Online</button>
+    <button type="button" class="opt" aria-pressed="false"><span class="mk"></span>Not sure yet</button>
+  </div>
+  <div class="row"><button class="back" data-back>Back</button></div>
+</section>
+
+<section class="step" data-step="3" data-name="Start">
+  <p class="count">Question 3 of 5</p>
+  <h2>When would you like to start?</h2>
+  <p class="hint">&nbsp;</p>
+  <div class="opts" data-key="start">
+    <button type="button" class="opt" aria-pressed="false"><span class="mk"></span>Right now</button>
+    <button type="button" class="opt" aria-pressed="false"><span class="mk"></span>In a few weeks</button>
+    <button type="button" class="opt" aria-pressed="false"><span class="mk"></span>In a few months</button>
+  </div>
+  <div class="row"><button class="back" data-back>Back</button></div>
+</section>
+
+<section class="step" data-step="4" data-name="Budget">
+  <p class="count">Question 4 of 5</p>
+  <h2>Coaching starts at €360 per 4 weeks.</h2>
+  <p class="hint">&nbsp;</p>
+  <div class="opts" data-key="budget">
+    <button type="button" class="opt" aria-pressed="false"><span class="mk"></span>Yes, that works for me</button>
+    <button type="button" class="opt" aria-pressed="false"><span class="mk"></span>That's more than I can invest right now</button>
+  </div>
+  <div class="row"><button class="back" data-back>Back</button></div>
+</section>
+
+<section class="step" data-step="5" data-name="Anything else">
+  <p class="count">Question 5 of 5</p>
+  <h2>Anything you'd like me to know or ask before the call?</h2>
+  <p class="hint">Optional.</p>
+  <div class="field"><textarea id="notes" aria-label="Anything else" placeholder="Your question or a few words about you"></textarea></div>
+  <div class="row"><button class="back" data-back>Back</button><button class="btn skip" data-next>Continue →</button></div>
+</section>
+
+<section class="step" data-step="6" data-name="Contact">
+  <p class="count">Almost there</p>
+  <h2>Where can I reach you?</h2>
+  <p class="hint">I'll use this to confirm your call.</p>
+  <div class="field"><label class="f" for="fname">First name</label><input type="text" id="fname" autocomplete="given-name"><p class="err" id="e-fname">Please add your first name.</p></div>
+  <div class="field"><label class="f" for="email">Email</label><input type="email" id="email" autocomplete="email" inputmode="email"><p class="err" id="e-email">Please add a valid email.</p></div>
+  <div class="row"><button class="back" data-back>Back</button><button class="btn skip" id="to-cal">Pick a time →</button></div>
+  <p class="note">Your answers are only used to prepare our call. <a href="/privacy">Privacy policy</a></p>
+</section>
+
+<section class="step" data-step="7" data-name="Calendar">
+  <p class="count">Last step</p>
+  <h2>Pick a time that suits you.</h2>
+  <p class="hint">Free 20-minute call on Zoom. Times are shown in your time zone.</p>
+  <div class="cal" id="cal"></div>
+  <p class="cal-fallback">Calendar not showing? <a id="cal-link" href="https://calendly.com/gulcan-aloglu/connection-call" target="_blank" rel="noopener">Open it here</a></p>
+  <div class="row"><button class="back" data-back>Back</button></div>
+</section>
+
+<section class="step" data-step="8" data-name="Booked">
+  <div class="done-icon" aria-hidden="true"></div>
+  <h2>You're booked<span id="done-name"></span>.</h2>
+  <p class="lead">You'll get a confirmation email with the Zoom link. I'll read your answers before we talk.</p>
+  <div class="guide-card">
+    <strong>While you wait</strong>
+    <p>Get the free guide: The 4 Rules of Core Control.</p>
+    <a class="btn" href="/the-4-rules-of-core-control" data-umami-event="Free guide click">Get the free guide →</a>
+  </div>
+  <p class="note"><a href="/">← Back to the homepage</a></p>
+</section>
+
+<section class="step" data-step="4" data-name="Beyond the Desk offer" id="alt">
+  <p class="count">Another way to start</p>
+  <h2>Start smaller with <em>Beyond the Desk.</em></h2>
+  <p class="lead">A 4-week program you do at home. After an in-depth movement assessment, you get a personalized 15-minute daily mobility and recovery routine, with demo videos and technique cues.</p>
+  <p class="hint">A good first step if full coaching isn't the right fit for now.</p>
+  <button class="btn btn-wide" id="alt-yes">Ask about Beyond the Desk on the call →</button>
+  <p class="note" style="text-align:center"><a href="/the-4-rules-of-core-control" data-umami-event="Free guide click">Or start with the free guide</a></p>
+  <div class="row"><button class="back" data-back>Back</button></div>
+</section>
+
+</div></main>
+<footer>© 2026 Gülcan Aloğlu · <a href="/privacy">Privacy</a></footer>
+
+<script>
+(function(){
+var CAL='https://calendly.com/gulcan-aloglu/connection-call';
+var steps=[].slice.call(document.querySelectorAll('.step')),cur=0,answers={},booked=false,hist=[],ALT=steps.indexOf(document.getElementById('alt'));
+var src='';try{src=sessionStorage.getItem('ga_src')||'';if(!src){var u=new URLSearchParams(location.search),r=document.referrer||'',h='';try{h=r?new URL(r).hostname.replace(/^www\./,''):''}catch(e){}
+ src=u.get('utm_source')?u.get('utm_source')+(u.get('utm_medium')?' / '+u.get('utm_medium'):''):(h&&h!=='gulcan-alo.com'?h:(/Instagram/i.test(navigator.userAgent)?'instagram (no link info)':'direct (typed, bookmark or QR code)'));sessionStorage.setItem('ga_src',src)}}catch(e){}
+document.querySelectorAll('[data-umami-event]').forEach(function(b){b.setAttribute('data-umami-event-source',src)});
+var sent={};
+function track(n){if(sent[n])return;sent[n]=1;try{if(window.umami&&umami.track)umami.track(n,{source:src});else setTimeout(function(){sent[n]=0;if(window.umami&&umami.track)track(n)},1500)}catch(e){}}
+function go(i){hist.push(cur);show(i)}
+function show(i){steps[cur].classList.remove('on');cur=i;steps[i].classList.add('on');
+ document.getElementById('bar').style.width=Math.min(100,(i===ALT?4.5:i)/7*100)+'%';
+ window.scrollTo(0,0);
+ var s=steps[i];track('Booking '+s.dataset.step+': '+s.dataset.name);
+ var f=s.querySelector('input,textarea');if(f&&window.innerWidth>700)setTimeout(function(){f.focus()},50)}
+document.querySelectorAll('[data-next]').forEach(function(b){b.onclick=function(){go(cur+1)}});
+document.querySelectorAll('[data-back]').forEach(function(b){b.onclick=function(){show(hist.length?hist.pop():0)}});
+document.querySelectorAll('.opts').forEach(function(g){
+ var multi=g.hasAttribute('data-multi'),key=g.dataset.key,opts=[].slice.call(g.querySelectorAll('.opt'));
+ opts.forEach(function(o){o.onclick=function(){
+  if(multi){var p=o.getAttribute('aria-pressed')==='true';o.setAttribute('aria-pressed',!p);
+   if(o.hasAttribute('data-other')){var w=g.querySelector('.other-in');w.classList.toggle('on',!p);if(!p)w.querySelector('input').focus()}
+   var any=opts.some(function(x){return x.getAttribute('aria-pressed')==='true'});
+   g.parentNode.querySelector('[data-next]').disabled=!any;
+  }else{opts.forEach(function(x){x.setAttribute('aria-pressed',x===o)});answers[key]=o.textContent.trim();var alt=key==='budget'&&o===opts[1];setTimeout(function(){go(alt?ALT:cur+1)},260)}
+ }})});
+function goals(){var g=document.querySelector('[data-key=goals]');return [].slice.call(g.querySelectorAll('.opt[aria-pressed=true]')).map(function(o){
+ if(o.hasAttribute('data-other')){var v=document.getElementById('goals-other').value.trim();return v?'Other: '+v:'Other'}return o.textContent.trim()}).join('; ')}
+document.getElementById('alt-yes').onclick=function(){answers.budget='Above budget, interested in Beyond the Desk';track('Booking 4b: Chose Beyond the Desk');go(5)};
+var re=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+document.getElementById('to-cal').onclick=function(){
+ var n=document.getElementById('fname'),e=document.getElementById('email'),ok=true;
+ document.getElementById('e-fname').classList.toggle('on',!n.value.trim());if(!n.value.trim())ok=false;
+ document.getElementById('e-email').classList.toggle('on',!re.test(e.value.trim()));if(!re.test(e.value.trim()))ok=false;
+ if(!ok)return;
+ var notes=document.getElementById('notes').value.trim();
+ var summary='Goals: '+goals()+'\nFormat: '+(answers.format||'')+'\nStart: '+(answers.start||'')+'\nInvestment: '+(answers.budget||'')+(notes?'\nNotes: '+notes:'')+'\nSource: '+src;
+ var q=new URLSearchParams({name:n.value.trim(),email:e.value.trim(),a1:summary,hide_gdpr_banner:'1',hide_event_type_details:'1',primary_color:'4a1a20',text_color:'2b1a1d',background_color:'faf6f5',embed_type:'Inline',embed_domain:location.hostname||'gulcan-alo.com'});
+ var url=CAL+'?'+q.toString();
+ document.getElementById('cal-link').href=CAL+'?'+new URLSearchParams({name:n.value.trim(),email:e.value.trim(),a1:summary}).toString();
+ var c=document.getElementById('cal');c.innerHTML='';var f=document.createElement('iframe');f.src=url;f.title='Pick a time';f.loading='eager';c.appendChild(f);
+ go(7);
+};
+window.addEventListener('message',function(e){
+ if(!/calendly\.com$/.test((e.origin||'').replace(/^https?:\/\//,'')))return;
+ var ev=e.data&&e.data.event;if(!ev)return;
+ if(ev==='calendly.date_and_time_selected')track('Booking 7b: Time selected');
+ if(ev==='calendly.event_scheduled'&&!booked){booked=true;track('Booking 8: Call booked');
+  document.getElementById('done-name').textContent=', '+document.getElementById('fname').value.trim();go(8)}
+});
+document.addEventListener('keydown',function(e){if(e.key!=='Enter'||e.target.tagName==='TEXTAREA')return;
+ var s=steps[cur];if(cur===6){e.preventDefault();document.getElementById('to-cal').click();return}
+ var b=s.querySelector('[data-next]');if(b&&!b.disabled&&e.target.tagName!=='BUTTON'){e.preventDefault();b.click()}});
+track('Booking 0: Intro');
+})();
+</script>
+</body>
+</html>
