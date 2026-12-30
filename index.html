@@ -1071,5 +1071,17 @@ if(!src){var u=new URLSearchParams(location.search),r=document.referrer||'',h=''
 document.querySelectorAll('[data-umami-event]').forEach(function(b){b.setAttribute('data-umami-event-source',src)});
 }catch(e){}})();
 </script>
+<script>
+(function(){try{
+var names={'for-you':'Scroll 1: Who it is for','start':'Scroll 2: Offers','plan':'Scroll 3: Three phases','testimonials':'Scroll 4: Testimonials','steps':'Scroll 5: How it starts','more':'Scroll 6: Free guide','faq':'Scroll 7: FAQ','final-cta':'Scroll 8: Final call'};
+var seen={},q=[];
+function send(n){var src=sessionStorage.getItem('ga_src')||'';if(window.umami&&umami.track){umami.track(n,{source:src})}else{q.push(n)}}
+var t=setInterval(function(){if(window.umami&&umami.track){clearInterval(t);q.splice(0).forEach(send)}},1000);
+setTimeout(function(){clearInterval(t)},30000);
+if(!('IntersectionObserver' in window))return;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){var id=e.target.id;if(e.isIntersecting&&!seen[id]){var ids=Object.keys(names);ids.slice(0,ids.indexOf(id)+1).forEach(function(x){if(!seen[x]){seen[x]=1;var el=document.getElementById(x);if(el)io.unobserve(el);send(names[x])}})}})},{rootMargin:'0px 0px -40% 0px'});
+Object.keys(names).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el)});
+}catch(e){}})();
+</script>
 </body>
 </html>
