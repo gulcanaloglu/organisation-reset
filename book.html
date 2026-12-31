@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Book a discovery call · Gülcan Aloğlu</title>
-<meta name="description" content="Answer a few quick questions and pick a time for a free discovery call.">
+<title>Book a free consultation · Gülcan Aloğlu</title>
+<meta name="description" content="Answer a few quick questions and pick a time for a free consultation.">
 <link rel="canonical" href="https://gulcan-alo.com/book">
 <style>
 @font-face {
@@ -220,7 +220,7 @@ footer{text-align:center;font-size:.78rem;color:var(--muted-light);padding:1.5re
 
 <section class="step on" data-step="0" data-name="Intro">
   <h1>Let's see if we're<br><em>a good fit.</em></h1>
-  <p class="lead">A few quick questions so I can prepare. Then you pick a time for a free discovery call.</p>
+  <p class="lead">A few quick questions so I can prepare. Then you pick a time for a free consultation.</p>
   <div class="meta"><span>About 1 minute</span><span>Free 15-minute call</span><span>No commitment</span></div>
   <button class="btn btn-wide" data-next>Let's start →</button>
 </section>
@@ -301,7 +301,7 @@ footer{text-align:center;font-size:.78rem;color:var(--muted-light);padding:1.5re
   <p class="hint">Free 15-minute call on Zoom. Times are shown in your time zone.</p>
   <div class="cal" id="cal"></div>
   <div class="cal-alt">
-    <p>No time that works? <a href="mailto:hello@gulcan-alo.com?subject=Discovery%20call%3A%20another%20time" id="alt-mail" data-umami-event="Suggest another time">Suggest another time</a></p>
+    <p>No time that works? <a href="mailto:hello@gulcan-alo.com?subject=Free%20consultation%3A%20another%20time" id="alt-mail" data-umami-event="Suggest another time">Suggest another time</a></p>
     <p class="alt-note">Or email me at hello@gulcan-alo.com</p>
   </div>
   <p class="cal-fallback">Calendar not showing? <a id="cal-link" href="https://calendly.com/gulcan-aloglu/connection-call" target="_blank" rel="noopener">Open it here</a></p>
@@ -372,7 +372,7 @@ document.getElementById('to-cal').onclick=function(){
  var summary=window.__summary='Goals: '+goals()+'\nFormat: '+(answers.format||'')+'\nStart: '+(answers.start||'')+'\nInvestment: '+(answers.budget||'')+(notes?'\nNotes: '+notes:'')+'\nSource: '+src;
  var q=new URLSearchParams({name:n.value.trim(),email:e.value.trim(),a1:summary,hide_gdpr_banner:'1',hide_event_type_details:'1',primary_color:'4a1a20',text_color:'2b1a1d',background_color:'faf6f5',embed_type:'Inline',embed_domain:location.hostname||'gulcan-alo.com'});
  var url=CAL+'?'+q.toString();
- var nm=n.value.trim();document.getElementById('alt-mail').href='mailto:hello@gulcan-alo.com?subject='+encodeURIComponent('Discovery call: another time for '+nm)+'&body='+encodeURIComponent('Hi Gülcan,\n\nNone of the times work for me. Times that suit me:\n\n\n\nMy answers:\n'+summary+'\n\n'+nm);
+ var nm=n.value.trim();document.getElementById('alt-mail').href='mailto:hello@gulcan-alo.com?subject='+encodeURIComponent('Free consultation: another time for '+nm)+'&body='+encodeURIComponent('Hi Gülcan,\n\nNone of the times work for me. Times that suit me:\n\n\n\nMy answers:\n'+summary+'\n\n'+nm);
  document.getElementById('cal-link').href=CAL+'?'+new URLSearchParams({name:n.value.trim(),email:e.value.trim(),a1:summary}).toString();
  var c=document.getElementById('cal');c.innerHTML='';var f=document.createElement('iframe');f.src=url;f.title='Pick a time';f.loading='eager';c.appendChild(f);
  go(7);
