@@ -201,6 +201,7 @@ nav.scrolled { border-bottom-color: var(--border); }
   margin-top: 56px;
   border-bottom: 1px solid var(--border);
   position: relative; overflow: hidden;
+  background: var(--bg);
 }
 .hero-visual {
   position: relative; overflow: hidden;
@@ -229,7 +230,7 @@ nav.scrolled { border-bottom-color: var(--border); }
 .hero-content {
   display: flex; flex-direction: column; justify-content: flex-end;
   padding: 4rem 3rem 4rem;
-  background: var(--bg2);
+  background: var(--bg);
 }
 .hero-bg-text {
   position: absolute; top: 50%; right: -5%;
@@ -708,7 +709,7 @@ nav{background:rgba(250,246,245,.92)}
 #plan .plan-icon{color:var(--mauve)}
 #testimonials .testi-card::before{color:var(--hl)}
 #start .card-dark{background:var(--accent);border-color:var(--accent)}
-.card-flag{background:var(--mauve)}
+.card-flag{background:var(--mauve);top:-1px!important;left:-1px!important;right:-1px!important}
 .card-eyebrow{font-size:.7rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--hl);margin-bottom:.45rem}
 .card-dark .card-eyebrow{color:var(--hl-light)}
 .card-price{margin:.25rem 0 1.1rem;display:flex;align-items:baseline;gap:.45rem;flex-wrap:wrap}
@@ -760,7 +761,6 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--hl);outline-offset:
 .card-dark .freq-opt span{color:rgba(250,250,248,.82)}
 .card-dark .freq-opt i{color:rgba(250,250,248,.55)}
 .card-dark 
-.card-dark .card-dark 
 .coach{background:var(--accent)}
 .coach .clay{color:var(--hl-light)}
 #steps{background:var(--bg3) !important}
@@ -805,11 +805,11 @@ if(/[?&](no)?track\b/.test(q)&&history.replaceState){history.replaceState(null,'
     <div class="hero-inner">
       <h1 class="hero-tag r">1:1 Personal Training · Strength &amp; Mobility Coaching in Berlin</h1>
       <p class="hero-h r r1">
-        Get stronger.<br>Move freely.<br>
-        <em><span class="hl">Feel confident in your body.</span></em>
+        Train with intention<br>so your effort<br>
+        <em><span class="hl">turns into strength.</span></em>
       </p>
       <p class="hero-sub r r2">
-        Personalized strength &amp; mobility coaching to help you lift weights with confidence, overcome stiffness and build lasting strength, in the gym and in everyday life.
+        Want to get stronger but aren&rsquo;t sure how to train for it? I help you improve how you move, build a strength training program around your body and guide you through it, so the effort you put in finally turns into results you can see and feel.
       </p>
       <a href="/book" data-umami-event="Book discovery call" class="btn-primary r">Book a Free Consultation →</a>
     </div>
@@ -817,35 +817,42 @@ if(/[?&](no)?track\b/.test(q)&&history.replaceState){history.replaceState(null,'
 </section>
 
 <!-- 3. PROBLEM -->
-<section id="for-you" class="sec">
-  <div class="wrap">
-    <h2 class="r r1">Less random classes, machines and endless cardio.<br><span class="hl">More strength, built around your body.</span></h2>
-    <style>
-      .goals{max-width:640px;margin:2.5rem auto;text-align:left}
-      .goal{display:flex;gap:1rem;align-items:flex-start;padding:1.25rem 0;border-bottom:1px solid var(--bg3)}
-      .goal:last-child{border-bottom:0}
-      .goal-icon{flex:0 0 28px;width:28px;height:28px;color:var(--mauve);margin-top:2px}
-      .goal-icon svg{width:100%;height:100%;display:block}
-      .goal-t{font-family:'Syne',sans-serif;font-weight:700;font-size:18px;color:var(--text);margin-bottom:.3rem}
-      .goal-d{margin:0;font-size:16px;line-height:1.55;color:var(--muted)}
-    </style>
-    <div class="goals r">
-      <div class="goal"><span class="goal-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 7v10M3.5 9.5v5M17.5 7v10M20.5 9.5v5M6.5 12h11"/></svg></span><div><div class="goal-t">Build strength and muscle</div><p class="goal-d">Build strength you can feel and muscle you can see, with a program that progresses as you do.</p></div></div>
-      <div class="goal"><span class="goal-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg></span><div><div class="goal-t">Lift with confidence</div><p class="goal-d">Master the technique for barbell lifts, your first pull-up and strict push-ups, with hands-on correction in our sessions and video feedback in between.</p></div></div>
-      <div class="goal"><span class="goal-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M3 12h18M9.5 5.5 12 3l2.5 2.5M9.5 18.5 12 21l2.5-2.5M5.5 9.5 3 12l2.5 2.5M18.5 9.5 21 12l-2.5 2.5"/></svg></span><div><div class="goal-t">Move freely</div><p class="goal-d">Release the stiffness in your hips, back and shoulders and get your full range back.</p></div></div>
-      <div class="goal"><span class="goal-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5.5c0 4.4 3 8.2 7 9.5 4-1.3 7-5.1 7-9.5V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg></span><div><div class="goal-t">Keep your neck and back out of it</div><p class="goal-d">Build the control to put the effort into the right muscles, so heavier weights feel solid, not risky.</p></div></div>
-      <div class="goal"><span class="goal-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="m9 15 2 2 4-4"/></svg></span><div><div class="goal-t">Stay consistent, even when life gets busy</div><p class="goal-d">Have someone who follows your progress, helps you stay on track and adjusts your training when life doesn&rsquo;t go as planned.</p></div></div>
+
+<!-- 5. ENTRY OPTIONS -->
+<section id="problem" class="sec">
+  <style>
+    #problem{background:var(--bg2);border-bottom:1px solid var(--border)}
+    #problem h2{text-align:center}
+    .prob-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;max-width:1000px;margin:2.5rem auto 0;text-align:left}
+    .prob-card{background:#fff;border:1px solid var(--bg3);border-radius:0;padding:1.6rem 1.5rem}
+    .prob-n{font-size:.75rem;font-weight:600;letter-spacing:.14em;color:var(--hl);margin-bottom:.9rem}
+    .prob-t{font-family:'Syne',sans-serif;font-weight:700;font-size:20px;line-height:1.2;color:var(--text);margin-bottom:.6rem}
+    .prob-d{margin:0;font-size:16px;line-height:1.6;color:var(--muted)}
+    .prob-split{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;max-width:1000px;margin:3rem auto 0;padding-top:3rem;border-top:1px solid var(--bg3);text-align:left;align-items:start}
+    .prob-split h3{font-family:'Syne',sans-serif;font-weight:700;font-size:clamp(1.6rem,3.2vw,2.2rem);line-height:1.15;color:var(--text);margin:0}
+    .prob-split h3 .hl{display:block;margin-top:.6rem}
+    .prob-split p{margin:0;font-size:17px;line-height:1.65;color:var(--muted)}
+    @media(max-width:760px){.prob-grid,.prob-split{grid-template-columns:minmax(0,1fr)}.prob-split{gap:1.25rem}}
+  </style>
+  <div class="wrap-wide">
+    <h2 class="r r1">When your training <span class="hl">lacks direction&hellip;</span></h2>
+    <div class="prob-grid r">
+      <div class="prob-card"><div class="prob-n">01</div><div class="prob-t">You feel lost in the gym.</div><p class="prob-d">You know how to follow a fitness class. But the moment you enter the weights area, you don&rsquo;t know what to do.</p></div>
+      <div class="prob-card"><div class="prob-n">02</div><div class="prob-t">Your hard work is getting you nowhere.</div><p class="prob-d">You keep showing up. But months later, you don&rsquo;t feel any stronger or more capable, in the gym or in everyday life.</p></div>
+      <div class="prob-card"><div class="prob-n">03</div><div class="prob-t">You feel stiff instead of strong.</div><p class="prob-d">You want to lift heavier, but your neck or back feels tense. You question your technique and hold yourself back.</p></div>
     </div>
-    <a href="/book" data-umami-event="Book discovery call" class="btn-primary r">Book a Free Consultation →</a>
+    <div class="prob-split r">
+      <h3>Your effort isn&rsquo;t the problem. <span class="hl">It&rsquo;s how you&rsquo;re training.</span></h3>
+      <p>You deserve to feel stronger for the effort you put in. If your training doesn&rsquo;t work for your body, you won&rsquo;t get stronger.</p>
+    </div>
   </div>
 </section>
 
-<!-- 5. ENTRY OPTIONS -->
 <section id="start" class="sec">
   <div class="wrap-wide">
     <p class="label r">Personalized Strength &amp; Mobility Coaching</p>
     <h2 class="r r1">A clear plan. A stronger&nbsp;you.</h2>
-    <p class="start-intro r">You don't need another random workout routine. You need to know what to train, how much weight to lift, when to progress and what to do when something doesn't feel right.</p>
+    <p class="start-intro r">You need to know what to train, how much weight to lift, when to progress and what to do when something doesn't feel right.</p>
     <p class="start-intro r">Together, we'll build a program around your body, goals and schedule. I'll follow your progress and adjust your training along the way, so you're never left guessing what to do next.</p>
     <div class="cards2 r">
       <div class="card card-dark">
@@ -998,6 +1005,29 @@ if(/[?&](no)?track\b/.test(q)&&history.replaceState){history.replaceState(null,'
 </section>
 
 <!-- 14. SECONDARY OFFERS -->
+<section id="for-you" class="sec">
+  <div class="wrap">
+    <h2 class="r r1">What changes<br><span class="hl">when you train with intention.</span></h2>
+    <style>
+      .goals{max-width:640px;margin:2.5rem auto;text-align:left}
+      .goal{display:flex;gap:1rem;align-items:flex-start;padding:1.25rem 0;border-bottom:1px solid var(--bg3)}
+      .goal:last-child{border-bottom:0}
+      .goal-icon{flex:0 0 28px;width:28px;height:28px;color:var(--mauve);margin-top:2px}
+      .goal-icon svg{width:100%;height:100%;display:block}
+      .goal-t{font-family:'Syne',sans-serif;font-weight:700;font-size:18px;color:var(--text);margin-bottom:.3rem}
+      .goal-d{margin:0;font-size:16px;line-height:1.55;color:var(--muted)}
+    </style>
+    <div class="goals r">
+      <div class="goal"><span class="goal-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 7v10M3.5 9.5v5M17.5 7v10M20.5 9.5v5M6.5 12h11"/></svg></span><div><div class="goal-t">Build strength and muscle</div><p class="goal-d">Build strength you can feel and muscle you can see, with a program that progresses as you do.</p></div></div>
+      <div class="goal"><span class="goal-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg></span><div><div class="goal-t">Lift with confidence</div><p class="goal-d">Master the technique for barbell lifts, your first pull-up and strict push-ups, with hands-on correction in our sessions and video feedback in between.</p></div></div>
+      <div class="goal"><span class="goal-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M3 12h18M9.5 5.5 12 3l2.5 2.5M9.5 18.5 12 21l2.5-2.5M5.5 9.5 3 12l2.5 2.5M18.5 9.5 21 12l-2.5 2.5"/></svg></span><div><div class="goal-t">Move freely</div><p class="goal-d">Release the stiffness in your hips, back and shoulders and get your full range back.</p></div></div>
+      <div class="goal"><span class="goal-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5.5c0 4.4 3 8.2 7 9.5 4-1.3 7-5.1 7-9.5V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg></span><div><div class="goal-t">Keep your neck and back out of it</div><p class="goal-d">Build the control to put the effort into the right muscles, so heavier weights feel solid, not risky.</p></div></div>
+      <div class="goal"><span class="goal-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="m9 15 2 2 4-4"/></svg></span><div><div class="goal-t">Stay consistent, even when life gets busy</div><p class="goal-d">Have someone who follows your progress, helps you stay on track and adjusts your training when life doesn&rsquo;t go as planned.</p></div></div>
+    </div>
+    <a href="/book" data-umami-event="Book discovery call" class="btn-primary r">Book a Free Consultation →</a>
+  </div>
+</section>
+
 <section id="more" class="sec">
   <div class="wrap-wide">
     <p class="label r">Free guide</p>
@@ -1090,7 +1120,7 @@ document.querySelectorAll('[data-umami-event]').forEach(function(b){b.setAttribu
 </script>
 <script>
 (function(){try{
-var names={'for-you':'Scroll 1: Who it is for','start':'Scroll 2: Offers','plan':'Scroll 3: Three phases','testimonials':'Scroll 4: Testimonials','steps':'Scroll 5: How it starts','more':'Scroll 6: Free guide','faq':'Scroll 7: FAQ','final-cta':'Scroll 8: Final call'};
+var names={'problem':'Scroll 1: Problem','start':'Scroll 2: Offers','plan':'Scroll 3: Three phases','testimonials':'Scroll 4: Testimonials','steps':'Scroll 5: How it starts','for-you':'Scroll 6: What changes','more':'Scroll 7: Free guide','faq':'Scroll 8: FAQ','final-cta':'Scroll 9: Final call'};
 var seen={},q=[];
 function send(n){var src=sessionStorage.getItem('ga_src')||'';if(window.umami&&umami.track){umami.track(n,{source:src})}else{q.push(n)}}
 var t=setInterval(function(){if(window.umami&&umami.track){clearInterval(t);q.splice(0).forEach(send)}},1000);
